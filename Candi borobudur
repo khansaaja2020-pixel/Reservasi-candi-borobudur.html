@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Reservasi Wisata</title>
+</head>
+<body>
+
+    <h2>Form Reservasi Paket Wisata - Candi Borobudur</h2>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+
+        <!-- Hidden ID Partner -->
+        <input type="hidden" name="id_partner" value="PARTNER2026">
+
+        <!-- Identitas -->
+        <label>Nama Lengkap:</label><br>
+        <input type="text" name="nama" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <!-- PIN 6 Digit -->
+        <label>Buat PIN (6 Digit):</label><br>
+        <input type="password" name="pin" pattern="[0-9]{6}" maxlength="6" placeholder="6 angka" required>
+        <br><br>
+
+        <!-- Lokasi Penjemputan -->
+        <label>Provinsi:</label><br>
+        <select name="provinsi" required>
+            <option value="">-- Pilih Provinsi --</option>
+            <option>Jawa Tengah</option>
+            <option>DKI Jakarta</option>
+            <option>Bali</option>
+        </select><br><br>
+
+        <label>Kota:</label><br>
+        <select name="kota" required>
+            <option value="">-- Pilih Kota --</option>
+            <option>Magelang</option>
+            <option>Semarang</option>
+            <option>Yogyakarta</option>
+        </select><br><br>
+
+        <label>Meeting Point:</label><br>
+        <select name="meeting_point" required>
+            <option value="">-- Pilih Lokasi --</option>
+            <option>Bandara</option>
+            <option>Stasiun</option>
+            <option>Hotel</option>
+        </select><br><br>
+
+        <!-- Pencarian Destinasi -->
+        <label>Cari Paket Destinasi:</label><br>
+        <input type="search" name="destinasi" value="Candi Borobudur" required>
+        <br><br>
+
+        <!-- Tanggal & Waktu -->
+        <label>Tanggal Keberangkatan:</label><br>
+        <input type="date" name="tanggal" required>
+        <br><br>
+
+        <label>Jam Kumpul:</label><br>
+        <input type="time" name="jam" required>
+        <br><br>
+
+        <!-- Kapasitas -->
+        <label>Jumlah Peserta (1-20 orang):</label><br>
+        <input type="number" name="jumlah" min="1" max="20" required>
+        <br><br>
+
+        <!-- Dokumentasi -->
+        <label>Link Profil Media Sosial:</label><br>
+        <input type="url" name="sosial" placeholder="https://instagram.com/username" required>
+        <br><br>
+
+        <!-- Warna Grup -->
+        <label>Warna Seragam Grup:</label><br>
+        <input type="color" name="warna">
+        <br><br>
+
+        <!-- Metode Pembayaran -->
+        <label>Metode Pembayaran:</label><br>
+        <input type="radio" name="pembayaran" value="Full Payment" required> Full Payment<br>
+        <input type="radio" name="pembayaran" value="DP 50%"> DP 50%
+        <br><br>
+
+        <!-- Fasilitas Ekstra -->
+        <label>Fasilitas Ekstra:</label><br>
+        <input type="checkbox" name="fasilitas[]" value="Asuransi"> Asuransi Perjalanan<br>
+        <input type="checkbox" name="fasilitas[]" value="Kamera"> Sewa Kamera<br>
+        <input type="checkbox" name="fasilitas[]" value="Dinner"> Paket Makan Malam Romantis
+        <br><br>
+
+        <!-- Upload File -->
+        <label>Upload Scan KTP / Paspor:</label><br>
+        <input type="file" name="legalitas" accept=".jpg,.png,.pdf" required>
+        <br><br>
+
+        <input type="submit" value="Pesan Sekarang">
+
+    </form>
+
+</body>
+</html>
